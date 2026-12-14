@@ -1,0 +1,10 @@
+Comparison,Metric,N,Mean_difference,CI95_low,CI95_high
+Robust MPC minus Nominal MPC,Excess_internal,100,-2.9509383259e-05,-3.75096740626e-05,-2.19798281462e-05
+Robust MPC minus Nominal MPC,D_burden,100,4.0269498518e-05,4.01955504858e-05,4.03422893591e-05
+Robust MPC minus Nominal MPC,Maximum_C,100,-3.1270665044e-05,-3.88282240624e-05,-2.41135939779e-05
+Calibrated nominal MPC minus Robust MPC,Excess_internal,100,-6.078281784e-06,-8.73224741207e-06,-3.64588342222e-06
+Calibrated nominal MPC minus Robust MPC,D_burden,100,9.103793537e-05,9.0875784221e-05,9.12067045269e-05
+Calibrated nominal MPC minus Robust MPC,Maximum_C,100,-0.000119253749457,-0.000126362220785,-0.000111974530211
+Calibrated nominal MPC minus Nominal MPC,Excess_internal,100,-3.5587665043e-05,-4.57965966944e-05,-2.60684519543e-05
+Calibrated nominal MPC minus Nominal MPC,D_burden,100,0.000131307433888,0.000131200732647,0.000131415818711
+Calibrated nominal MPC minus Nominal MPC,Maximum_C,100,-0.000150524414501,-0.000150664955033,-0.000150394769797

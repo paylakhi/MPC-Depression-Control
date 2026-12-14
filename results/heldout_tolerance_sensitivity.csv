@@ -1,0 +1,16 @@
+Tolerance,Controller,N,Internal_violation_rate,Physical_violation_rate,Max_internal_exceedance
+0,Calibrated nominal MPC,100,0,0,0
+0,Nominal MPC,100,0.78,0,0.000150606106645
+0,Robust MPC,100,0.39,0,5.10069019057e-05
+1e-07,Calibrated nominal MPC,100,0,0,0
+1e-07,Nominal MPC,100,0.78,0,0.000150606106645
+1e-07,Robust MPC,100,0.39,0,5.10069019057e-05
+1e-06,Calibrated nominal MPC,100,0,0,0
+1e-06,Nominal MPC,100,0.71,0,0.000150606106645
+1e-06,Robust MPC,100,0.33,0,5.10069019057e-05
+5e-06,Calibrated nominal MPC,100,0,0,0
+5e-06,Nominal MPC,100,0.44,0,0.000150606106645
+5e-06,Robust MPC,100,0.18,0,5.10069019057e-05
+1e-05,Calibrated nominal MPC,100,0,0,0
+1e-05,Nominal MPC,100,0.42,0,0.000150606106645
+1e-05,Robust MPC,100,0.16,0,5.10069019057e-05

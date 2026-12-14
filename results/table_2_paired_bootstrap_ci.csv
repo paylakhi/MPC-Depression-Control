@@ -1,0 +1,73 @@
+Feedback_months,Comparator,Metric,N,Mean_robust_minus_comparator,CI_low,CI_high
+1,Nominal MPC,D_burden,10,2.76125398e-06,2.546083608e-06,2.97024928625e-06
+1,Nominal MPC,Maximum_C,10,-3.38203335e-06,-3.54617719475e-06,-3.22875966e-06
+1,Nominal MPC,Internal_violation,10,-0.4,-0.7,-0.1
+1,Nominal MPC,Physical_violation,10,0,0,0
+1,Safety-margin MPC (0.02375),D_burden,10,-0.00021594533359,-0.00021624359334,-0.000215672672242
+1,Safety-margin MPC (0.02375),Maximum_C,10,0.00024681801226,0.000246644924977,0.000246991243266
+1,Safety-margin MPC (0.02375),Internal_violation,10,0.6,0.3,0.9
+1,Safety-margin MPC (0.02375),Physical_violation,10,0,0,0
+1,Safety-margin MPC (0.02380),D_burden,10,-0.00017225107673,-0.000172514064859,-0.000171988770425
+1,Safety-margin MPC (0.02380),Maximum_C,10,0.00019677847135,0.000196596016487,0.0001969415485
+1,Safety-margin MPC (0.02380),Internal_violation,10,0.6,0.3,0.9
+1,Safety-margin MPC (0.02380),Physical_violation,10,0,0,0
+1,Safety-margin MPC (0.02385),D_burden,10,-0.00012849691546,-0.000128755633891,-0.000128261589188
+1,Safety-margin MPC (0.02385),Maximum_C,10,0.00014673869489,0.00014656459334,0.000146899277801
+1,Safety-margin MPC (0.02385),Internal_violation,10,0.6,0.3,0.9
+1,Safety-margin MPC (0.02385),Physical_violation,10,0,0,0
+1,Safety-margin MPC (0.02390),D_burden,10,-8.476345392e-05,-8.50027610048e-05,-8.4539724135e-05
+1,Safety-margin MPC (0.02390),Maximum_C,10,9.669868785e-05,9.65314318898e-05,9.68585374777e-05
+1,Safety-margin MPC (0.02390),Internal_violation,10,0.6,0.3,0.9
+1,Safety-margin MPC (0.02390),Physical_violation,10,0,0,0
+1,Safety-margin MPC (0.02395),D_burden,10,-4.099551097e-05,-4.1206853953e-05,-4.07757629865e-05
+1,Safety-margin MPC (0.02395),Maximum_C,10,4.665844421e-05,4.64935908012e-05,4.68155623407e-05
+1,Safety-margin MPC (0.02395),Internal_violation,10,0.6,0.3,0.9
+1,Safety-margin MPC (0.02395),Physical_violation,10,0,0,0
+3,Nominal MPC,D_burden,10,1.329055674e-05,1.29410956793e-05,1.36536883763e-05
+3,Nominal MPC,Maximum_C,10,-9.42397022e-06,-1.3248996811e-05,-6.5297317555e-06
+3,Nominal MPC,Internal_violation,10,-0.5,-0.8,-0.2
+3,Nominal MPC,Physical_violation,10,0,0,0
+3,Safety-margin MPC (0.02375),D_burden,10,-0.00020540379183,-0.000205946174827,-0.000204838825991
+3,Safety-margin MPC (0.02375),Maximum_C,10,0.00024086606394,0.000237099021438,0.000243621761894
+3,Safety-margin MPC (0.02375),Internal_violation,10,0.2,0,0.5
+3,Safety-margin MPC (0.02375),Physical_violation,10,0,0,0
+3,Safety-margin MPC (0.02380),D_burden,10,-0.00016168394939,-0.000162186423489,-0.000161168637791
+3,Safety-margin MPC (0.02380),Maximum_C,10,0.00019080819484,0.000187156823325,0.000193602275211
+3,Safety-margin MPC (0.02380),Internal_violation,10,0.2,0,0.5
+3,Safety-margin MPC (0.02380),Physical_violation,10,0,0,0
+3,Safety-margin MPC (0.02385),D_burden,10,-0.00011793672682,-0.000118368379966,-0.00011747125415
+3,Safety-margin MPC (0.02385),Maximum_C,10,0.00014075055281,0.000136929727401,0.000143609857327
+3,Safety-margin MPC (0.02385),Internal_violation,10,0.2,0,0.5
+3,Safety-margin MPC (0.02385),Physical_violation,10,0,0,0
+3,Safety-margin MPC (0.02390),D_burden,10,-7.419667431e-05,-7.459744332e-05,-7.37685271918e-05
+3,Safety-margin MPC (0.02390),Maximum_C,10,9.069256386e-05,8.704125739e-05,9.3542098224e-05
+3,Safety-margin MPC (0.02390),Internal_violation,10,0.2,0,0.5
+3,Safety-margin MPC (0.02390),Physical_violation,10,0,0,0
+3,Safety-margin MPC (0.02395),D_burden,10,-3.045438466e-05,-3.08167381717e-05,-3.0035765511e-05
+3,Safety-margin MPC (0.02395),Maximum_C,10,4.06343883e-05,3.70918855345e-05,4.35588202165e-05
+3,Safety-margin MPC (0.02395),Internal_violation,10,0.2,0,0.5
+3,Safety-margin MPC (0.02395),Physical_violation,10,0,0,0
+6,Nominal MPC,D_burden,10,5.883768103e-05,5.85057863565e-05,5.9212391826e-05
+6,Nominal MPC,Maximum_C,10,-2.801072279e-05,-5.4746692088e-05,-7.24286820725e-06
+6,Nominal MPC,Internal_violation,10,-0.6,-0.9,-0.3
+6,Nominal MPC,Physical_violation,10,0,0,0
+6,Safety-margin MPC (0.02375),D_burden,10,-0.00015981035001,-0.000160596864307,-0.000159009874055
+6,Safety-margin MPC (0.02375),Maximum_C,10,0.00022262410405,0.000196118110725,0.000242772757379
+6,Safety-margin MPC (0.02375),Internal_violation,10,0.1,0,0.3
+6,Safety-margin MPC (0.02375),Physical_violation,10,0,0,0
+6,Safety-margin MPC (0.02380),D_burden,10,-0.00011608225663,-0.000116769679148,-0.000115329864937
+6,Safety-margin MPC (0.02380),Maximum_C,10,0.00017249741985,0.000145556447758,0.000192921349652
+6,Safety-margin MPC (0.02380),Internal_violation,10,0.1,0,0.3
+6,Safety-margin MPC (0.02380),Physical_violation,10,0,0,0
+6,Safety-margin MPC (0.02385),D_burden,10,-7.235348582e-05,-7.29232278075e-05,-7.17072701175e-05
+6,Safety-margin MPC (0.02385),Maximum_C,10,0.00012237059522,9.56540130813e-05,0.000143138358962
+6,Safety-margin MPC (0.02385),Internal_violation,10,0.1,0,0.3
+6,Safety-margin MPC (0.02385),Physical_violation,10,0,0,0
+6,Safety-margin MPC (0.02390),D_burden,10,-2.862260511e-05,-2.91184250343e-05,-2.80833695853e-05
+6,Safety-margin MPC (0.02390),Maximum_C,10,7.224363347e-05,4.557409402e-05,9.33100550755e-05
+6,Safety-margin MPC (0.02390),Internal_violation,10,0,0,0
+6,Safety-margin MPC (0.02390),Physical_violation,10,0,0,0
+6,Safety-margin MPC (0.02395),D_burden,10,1.510821999e-05,1.4696525389e-05,1.5537005839e-05
+6,Safety-margin MPC (0.02395),Maximum_C,10,2.211652816e-05,-3.20239963975e-06,4.2978898833e-05
+6,Safety-margin MPC (0.02395),Internal_violation,10,-0.1,-0.3,0
+6,Safety-margin MPC (0.02395),Physical_violation,10,0,0,0
